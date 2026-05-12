@@ -1,0 +1,52 @@
+Task,TTL_Name,TTL_Code_Decimal,TTL_Code_Binary,Source_File
+vanilla_baseline,beginVanilla,27,#00011011,ROSES_VanillaBaseline_Task_physio_setup.iqx
+vanilla_baseline,minutes (4 min remaining),29,#00011101,ROSES_VanillaBaseline_Task_physio_setup.iqx
+vanilla_baseline,minutes (3 min remaining),30,#00011110,ROSES_VanillaBaseline_Task_physio_setup.iqx
+vanilla_baseline,minutes (2 min remaining),31,#00011111,ROSES_VanillaBaseline_Task_physio_setup.iqx
+vanilla_baseline,minutes (1 min remaining),32,#00100000,ROSES_VanillaBaseline_Task_physio_setup.iqx
+vanilla_baseline,endVanilla,28,#00011100,ROSES_VanillaBaseline_Task_physio_setup.iqx
+sdtt,begin_task,1,#00000001,sdtt_physio_setup.iqx
+sdtt,newday,2,#00000010,sdtt_physio_setup.iqx
+sdtt,choice s1,3,#00000011,sdtt_physio_setup.iqx
+sdtt,fb a1,5,#00000101,sdtt_physio_setup.iqx
+sdtt,end_task,6,#00000110,sdtt_physio_setup.iqx
+sdtt,choice s2,9,#00001001,sdtt_physio_setup.iqx
+sdtt,choice s3,10,#00001010,sdtt_physio_setup.iqx
+sdtt,choice s4,11,#00001011,sdtt_physio_setup.iqx
+sdtt,choice s5,12,#00001100,sdtt_physio_setup.iqx
+sdtt,choice s6,13,#00001101,sdtt_physio_setup.iqx
+sdtt,vigor_aversive,14,#00001110,sdtt_physio_setup.iqx
+sdtt,fb a2,15,#00001111,sdtt_physio_setup.iqx
+sdtt,fb a3,16,#00010000,sdtt_physio_setup.iqx
+sdtt,fb a4,17,#00010001,sdtt_physio_setup.iqx
+sdtt,fb a5,18,#00010010,sdtt_physio_setup.iqx
+sdtt,fb a6,19,#00010011,sdtt_physio_setup.iqx
+sdtt,fb a7,20,#00010100,sdtt_physio_setup.iqx
+sdtt,fb a8,21,#00010101,sdtt_physio_setup.iqx
+sdtt,fb a9,22,#00010110,sdtt_physio_setup.iqx
+sdtt,fb a10,23,#00010111,sdtt_physio_setup.iqx
+sdtt,fb a11,24,#00011000,sdtt_physio_setup.iqx
+sdtt,fb a12,25,#00011001,sdtt_physio_setup.iqx
+sdtt,vigor_appetitive,26,#00011010,sdtt_physio_setup.iqx
+control_panel,rewardAdisplayedPhysio,101,#01100101,control_panel_task_physio_setup.iqx
+control_panel,rewardBdisplayedPhysio,103,#01100111,control_panel_task_physio_setup.iqx
+control_panel,instruQuizFeedbackPhysio,109,#01101101,control_panel_task_physio_setup.iqx
+control_panel,pavMachinePhysio,111,#01101111,control_panel_task_physio_setup.iqx
+control_panel,pavSnackPhysio,117,#01110101,control_panel_task_physio_setup.iqx
+control_panel,pavQuizFeedbackPhysio,119,#01110111,control_panel_task_physio_setup.iqx
+control_panel,pavQuizPhysio,149,#10010101,control_panel_task_physio_setup.iqx
+control_panel,instruBlockBeginPhysio,158,#10011110,control_panel_task_physio_setup.iqx
+control_panel,pavPhaseBeginPhysio,159,#10011111,control_panel_task_physio_setup.iqx
+control_panel,instruPhaseBeginPhysio,165,#10100101,control_panel_task_physio_setup.iqx
+control_panel,sendPitBeginPhysio,166,#10100110,control_panel_task_physio_setup.iqx
+control_panel,sendPavBlockBeginPhysio,167,#10100111,control_panel_task_physio_setup.iqx
+control_panel,sendPavBeginPhysio,168,#10101000,control_panel_task_physio_setup.iqx
+control_panel,PITMachPhysio social1,181,#10110101,control_panel_task_physio_setup.iqx
+control_panel,PITMachPhysio social2,182,#10110110,control_panel_task_physio_setup.iqx
+control_panel,PITMachPhysio social3,183,#10110111,control_panel_task_physio_setup.iqx
+control_panel,PITMachPhysio fractal1,184,#10111000,control_panel_task_physio_setup.iqx
+control_panel,PITMachPhysio fractal2,185,#10111001,control_panel_task_physio_setup.iqx
+control_panel,PITMachPhysio fractal3,186,#10111010,control_panel_task_physio_setup.iqx
+control_panel,leftStimuliChosenPhysio,187,#10111011,control_panel_task_physio_setup.iqx
+control_panel,rightStimuliChosenPhysio,188,#10111100,control_panel_task_physio_setup.iqx
+control_panel,experimentEndPhysio,209,#11010001,control_panel_task_physio_setup.iqx
